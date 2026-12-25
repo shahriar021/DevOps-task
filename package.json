@@ -1,0 +1,19 @@
+{
+  "name": "devops-task",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test --experimental-test-coverage",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "prom-client": "15.1.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "globals": "17.15.1"
+  }
+}

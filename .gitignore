@@ -1,0 +1,10 @@
+node_modules
+coverage
+*.log
+health_log.txt*
+.env
+.terraform
+*.tfstate*
+*.tfplan
+backend.hcl
+.DS_Store
