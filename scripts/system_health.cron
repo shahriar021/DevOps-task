@@ -1,0 +1,1 @@
+*/5 * * * * LOG_FILE=/var/log/health_log.txt /opt/scripts/system_health.sh --json >/dev/null 2>&1
