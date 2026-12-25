@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata: { name: devops-task }
+data:
+  PORT: "8080"
+  LOG_LEVEL: info
+  APP_ENV: kubernetes
