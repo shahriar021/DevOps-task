@@ -5,7 +5,7 @@
 |---|---|
 | App and unit tests | Tested (4 tests pass, lint passes) |
 | Health script | Tested on Linux |
-| Dockerfile, compose, monitoring | Written, NOT yet run |
+| Dockerfile, compose, monitoring | Run on macOS with Docker Desktop, dashboards show data |
 | GitHub Actions | Written, NOT yet run |
 | Kubernetes | Written, NOT yet run |
 | Terraform and EC2 deploy | Written, NOT tested: I do not have an AWS account |
@@ -20,7 +20,7 @@ curl localhost:8080/
 curl localhost:8080/health
 curl localhost:8080/metrics
 ```
-Final image size: _fill in from `docker images devops-task`_.
+Final image size: 166MB.
 
 ## Run tests
 ```bash
@@ -35,7 +35,7 @@ for i in $(seq 200); do curl -s localhost:8080/ >/dev/null; curl -s localhost:80
 ```
 Open http://localhost:3000, log in with the values from `.env`, and open Dashboards: Application, Host, Containers.
 
-On macOS, Node Exporter and cAdvisor report the Docker Desktop Linux VM, not the Mac. cAdvisor may not show container names on some Docker Desktop versions.
+On macOS, Node Exporter and cAdvisor report the Docker Desktop Linux VM, not the Mac. For cAdvisor, I had to turn off "Use containerd for pulling and storing images" and mount the Docker socket.
 
 Screenshots: add `application.png`, `host.png`, `containers.png` to `docs/screenshots/`.
 
