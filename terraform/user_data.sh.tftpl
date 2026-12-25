@@ -1,0 +1,13 @@
+#!/bin/bash
+set -euo pipefail
+dnf install -y docker
+systemctl enable --now docker
+cat > /etc/devops-task.env <<'ENV'
+AWS_REGION=${region}
+LOG_GROUP=${log_group}
+APP_ENV=${env}
+ENV
+cat > /usr/local/bin/deploy.sh <<'SCRIPT'
+${deploy}
+SCRIPT
+bash /usr/local/bin/deploy.sh '${image}'
