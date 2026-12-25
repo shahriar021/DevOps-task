@@ -1,0 +1,11 @@
+node_modules
+.git
+.github
+test
+k8s
+terraform
+monitoring
+docs
+coverage
+*.log
+.env*
