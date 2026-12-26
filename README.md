@@ -6,7 +6,7 @@
 | App and unit tests | Tested (4 tests pass, lint passes) |
 | Health script | Tested on Linux |
 | Dockerfile, compose, monitoring | Run on macOS with Docker Desktop, dashboards show data |
-| GitHub Actions | Written, NOT yet run |
+| GitHub Actions | Passed on GitHub (deploy skipped, no AWS account) |
 | Kubernetes | Written, NOT yet run |
 | Terraform and EC2 deploy | Written, NOT tested: I do not have an AWS account |
 
