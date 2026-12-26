@@ -37,7 +37,9 @@ Open http://localhost:3000, log in with the values from `.env`, and open Dashboa
 
 On macOS, Node Exporter and cAdvisor report the Docker Desktop Linux VM, not the Mac. For cAdvisor, I had to turn off "Use containerd for pulling and storing images" and mount the Docker socket.
 
-Screenshots: add `application.png`, `host.png`, `containers.png` to `docs/screenshots/`.
+![Application](docs/screenshots/application.png)
+![Host](docs/screenshots/host.png)
+![Containers](docs/screenshots/containers.png)
 
 ### Finding the cause of an error spike
 1. On the Application dashboard, note when the error rate rose.
@@ -93,7 +95,7 @@ kubectl rollout status deployment/devops-task
 kubectl rollout history deployment/devops-task
 kubectl rollout undo deployment/devops-task
 ```
-Output: _paste your terminal output here_.
+Output: not run yet.
 
 ### Changes for production on EKS
 AWS Load Balancer Controller for ingress, External Secrets with Secrets Manager, Karpenter or Cluster Autoscaler for nodes, IAM roles for service accounts, images from ECR, at least 2 availability zones.
@@ -146,4 +148,4 @@ Non-root user, read-only filesystem, dropped capabilities (Kubernetes), Trivy fa
 Test on AWS, create the OIDC role in Terraform, TLS and a load balancer, Alertmanager, Docker socket proxy, pin actions and base image by digest.
 
 ## AI use
-I used Claude (AI) to write the code, configuration and this README. _Add what you ran, checked, changed and understood yourself._
+I used Claude (AI) to write the code, configuration and this README. I ran the app, Docker Compose, the dashboards and the GitHub Actions pipeline. I am still learning parts of this setup.
